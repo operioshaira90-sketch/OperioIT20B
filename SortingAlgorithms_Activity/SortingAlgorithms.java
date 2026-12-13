@@ -1,6 +1,5 @@
 public class SortingAlgorithms {
-
-    // 1. Bubble Sort (from class slides)
+    
     public static void bubbleSort(int[] arr) {
         for (int i = 0; i < arr.length - 1; i++) {
             for (int j = 0; j < arr.length - i - 1; j++) {
@@ -13,7 +12,6 @@ public class SortingAlgorithms {
         }
     }
 
-    // 2. Selection Sort (from class slides)
     public static void selectionSort(int[] arr) {
         for (int i = 0; i < arr.length - 1; i++) {
             int minIndex = i;
@@ -41,7 +39,6 @@ public class SortingAlgorithms {
         }
     }
 
-    // Helper method to display arrays cleanly (matching class print loop)
     public static void displayArray(int[] arr) {
         for (int i = 0; i < arr.length; i++) {
             System.out.print(arr[i] + " ");
@@ -50,25 +47,21 @@ public class SortingAlgorithms {
     }
 
     public static void main(String[] args) {
-        // Array with 10 unsorted numbers
         int originalArr[] = {44, 38, 5, 47, 15, 36, 26, 27, 2, 46};
 
         System.out.print("Original Array: ");
         displayArray(originalArr);
 
-        // Separate copy for Bubble Sort
         int bubbleArr[] = originalArr.clone();
         bubbleSort(bubbleArr);
         System.out.print("Sorted Array using bubble sort: ");
         displayArray(bubbleArr);
 
-        // Separate copy for Selection Sort
         int selectionArr[] = originalArr.clone();
         selectionSort(selectionArr);
         System.out.print("Sorted Array using selection sort: ");
         displayArray(selectionArr);
 
-        // Separate copy for Insertion Sort
         int insertionArr[] = originalArr.clone();
         insertionSort(insertionArr);
         System.out.print("Sorted Array using insertion sort: ");
